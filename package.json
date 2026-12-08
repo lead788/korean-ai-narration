@@ -1,6 +1,6 @@
 {
   "name": "korean-ai-narration",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "한국어 글을 자연스러운 내레이션 음성(MP3)과 자막으로 만드는 Node.js 라이브러리 | Turn Korean text into natural narration audio (MP3) with subtitles.",
   "keywords": [
     "korean",
