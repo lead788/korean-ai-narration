@@ -1,0 +1,56 @@
+{
+  "name": "korean-ai-narration",
+  "version": "1.0.0",
+  "description": "한국어 글을 자연스러운 내레이션 음성(MP3)과 자막으로 만드는 Node.js 라이브러리 | Turn Korean text into natural narration audio (MP3) with subtitles.",
+  "keywords": [
+    "korean",
+    "korea",
+    "tts",
+    "text-to-speech",
+    "narration",
+    "voiceover",
+    "speech-synthesis",
+    "한국어TTS",
+    "음성합성",
+    "내레이션",
+    "나레이션",
+    "AI음성",
+    "자막생성",
+    "유튜브나레이션",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/ttsjobs?utm_source=npm&utm_medium=lib&utm_campaign=korean-ai-narration",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-ai-narration.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-ai-narration/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
